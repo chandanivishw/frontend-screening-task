@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  flex: 1 1 250px;
+  /* text-align: center; */
+  box-shadow: 0 4px 6px rgba(77, 75, 75, 0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+button {
+  background-color: rgb(69, 69, 155);
+  color: #f4f6f8;
+  border-radius: 5px;
+  padding: 5px 20px;
+
+}
